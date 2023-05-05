@@ -1,4 +1,4 @@
-Welcome to the API-project wiki!
+//Welcome to the API-project wiki!
 store = {
   session: {},
   groups: {
